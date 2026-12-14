@@ -19,7 +19,9 @@ Engineered for critical geotechnical assets—specifically open-pit mining high-
 - **Self-Supervised Representation Learning:** Incorporates architectural principles from the **NASA-IBM Prithvi Geospatial Foundation Model**, **TorchGeo**, and **DeepInSAR**, employing **75% spatial patch masking** over complex speckle and fringe patterns.
 - **Deep Phase Unwrapping:** A CNN-Transformer hybrid regression head directly resolving the continuous phase $\psi = \phi + 2\pi k$ overcoming cyclic $2\pi$ ambiguities.
 - **Geotechnical Tertiary Creep Early Warning:** Implements the **Fukuzono (1985) / Voight (1988)** inverse velocity criterion ($1/v \to 0$) to forecast time-of-failure ($t_f$) prior to catastrophic slope collapse under Trigger Action Response Plan (TARP) protocols.
-- **Real Empirical Benchmarks:** Calibrated against the **Chirano Gold Mine** open-pit high-walls (Ghana) and the **Canadian Rocky Mountains** highway transportation corridor (British Columbia / Alberta).
+- **Synthetic Geotechnical Benchmarks:** Model parameters and TARP thresholds are informed by open-pit slope stability literature and Chirano Gold Mine thesis methodology, while the bundled `run_pipeline.py` demo and `tests/` run on reproducible synthetic highwall radar simulations (proprietary mine prism datasets are excluded for confidentiality).
+
+> **Data & Reproducibility Notice:** The ViT-MAE, kinematic decomposition, and Fukuzono-Voight modules in `src/sar_core/` are verified by `pytest`. Default CLI runs (`run_pipeline.py`) use `generate_highwall_simulation()` and `generate_benchmark_prisms()` so the full pipeline is reproducible without proprietary Chirano Gold Mine or restricted Sentinel-1 SLC archives.
 
 ---
 
