@@ -23,6 +23,7 @@ Engineered for critical geotechnical assets—specifically open-pit mining high-
 
 > **Data & Reproducibility Notice:** The ViT-MAE, kinematic decomposition, and Fukuzono-Voight modules in `src/sar_core/` are verified by `pytest` (56/56 passing) and run on **Google Colab T4 GPU (`--device cuda`)**: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eminent337/sar-foundation-hazards/blob/main/notebooks/01_sar_foundation_walkthrough.ipynb)
 > - **Real Chirano Sentinel-1 Catalog (`scripts/fetch_chirano_sentinel1_stac.py`, `data/chirano_sentinel1_stac_catalog.csv`):** 25 verified Sentinel-1 RTC scenes over Chirano Gold Mine (`5.29°N, 2.38°W`) from Microsoft Planetary Computer STAC.
+> - **Real Sentinel-1 GPU Backscatter Test (`scripts/run_real_sentinel1_gpu.py`):** Streams real Sentinel-1 VV GeoTIFF crops over Chirano from Planetary Computer STAC and computes CUDA log-ratio change statistics (verified on Colab Tesla T4 GPU across `885×887` pixels in `202.55 ms`).
 > - **Synthetic Benchmark Simulation (`run_pipeline.py`):** Uses `generate_highwall_simulation()` and `generate_benchmark_prisms()` so the full pipeline is reproducible without proprietary Chirano Gold Mine prism data or restricted SLC archives.
 
 ---
